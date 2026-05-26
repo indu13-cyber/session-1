@@ -1,0 +1,19 @@
+Uses of Git
+Git is mainly used to track and manage code changes in software projects.
+Main Uses of Git
+1. Save Project Versions
+Git saves different versions of your project.
+If any error happens, you can return to older versions.
+
+2. Backup Code
+Your project history stays safe.
+Even if current code gets damaged, old code can be recovered.
+
+3. Team Collaboration
+Many developers can work on the same project together without overwriting each other’s code.
+
+4. Track Changes
+Git shows:
+What changed
+Who changed it
+When it changed

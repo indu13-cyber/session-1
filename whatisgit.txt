@@ -1,0 +1,31 @@
+What is Git?
+Git is a Version Control System (VCS).
+It is used to:
+Track code changes
+Save project versions
+Work with teams
+Restore old code if mistakes happen
+
+Example
+Suppose you are building a Python project.
+Day 1 → Login page created
+Day 2 → Added database
+Day 3 → Error came
+With Git, you can go back to older working versions easily.
+
+What is GitHub?
+GitHub Official Website
+GitHub is a cloud platform where Git projects are stored online.
+It helps developers:
+Store code online
+Share projects
+Collaborate with teams
+Upload portfolios
+Contribute to open source projects
+
+Difference Between Git and GitHub
+    Git	                            GitHub
+Software	                   Online platform
+Installed in computer	       Works on internet
+Tracks code changes	          Stores Git repositories
+Local system	                   Cloud storage
